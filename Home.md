@@ -6,6 +6,5 @@ Este proyecto es una propuesta de aprendizaje del lenguaje de programación C# e
 
 ### Autor:
 Giovanni García Rodríguez
-* Ingeniero electrónico y especialista en ingeniería de software, 
-* Desarrollador .Net y de sistemas embebidos desde 2006.
-* Instructor de desarrollo de software en Servicio Nacional de Aprendizaje SENA.
+Ingeniero electrónico y especialista en ingeniería de software, desarrollador .Net y de sistemas embebidos desde 2006.
+Instructor de desarrollo de software en Servicio Nacional de Aprendizaje SENA.
